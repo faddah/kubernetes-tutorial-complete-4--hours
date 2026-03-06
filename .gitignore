@@ -10,3 +10,4 @@
 
 # kube files
 kubectl
+minikube-darwin-arm64
